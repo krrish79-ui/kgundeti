@@ -17,3 +17,5 @@ In a web browser go to:  http://localhost:8080/control-tags/index.action.
 
 You should see a web page with Welcome to Struts 2!
 
+
+Test..................
